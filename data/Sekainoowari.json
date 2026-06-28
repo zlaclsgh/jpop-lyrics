@@ -1,0 +1,31 @@
+{
+  "artistEn": "Sekai no owari",
+  "artistKo": "세카이노오와리",
+  "songs": [
+    { "titleEn": "Anti-Hero", "tjNumber": "27940", "lyrics": [] },
+    { "titleEn": "Death Magic", "tjNumber": "52805", "lyrics": [] },
+    { "titleEn": "Diary", "tjNumber": "25014", "lyrics": [] },
+    { "titleEn": "Dragon Night", "tjNumber": "27684", "lyrics": [] },
+    { "titleEn": "Ginga gai no Akumu", "tjNumber": "52448", "lyrics": [] },
+    { "titleEn": "Habit", "tjNumber": "52745", "lyrics": [] },
+    { "titleEn": "Hakuchuu no Yume", "tjNumber": "27784", "lyrics": [] },
+    { "titleEn": "Honoo to Mori no Carnival", "tjNumber": "27779", "lyrics": [] },
+    { "titleEn": "Illumination", "tjNumber": "28941", "lyrics": [] },
+    { "titleEn": "Kachoufugetsu", "tjNumber": "27741", "lyrics": [] },
+    { "titleEn": "Maboroshi no Inochi", "tjNumber": "27768", "lyrics": [] },
+    { "titleEn": "MAGIC", "tjNumber": "52984", "lyrics": [] },
+    { "titleEn": "Nemurihime", "tjNumber": "28570", "lyrics": [] },
+    { "titleEn": "Pierrot", "tjNumber": "28608", "lyrics": [] },
+    { "titleEn": "Present", "tjNumber": "52480", "lyrics": [] },
+    { "titleEn": "Rain", "tjNumber": "28733", "lyrics": [] },
+    { "titleEn": "RPG", "tjNumber": "27434", "lyrics": [] },
+    { "titleEn": "Sasanqua", "tjNumber": "28810", "lyrics": [] },
+    { "titleEn": "silent", "tjNumber": "68361", "lyrics": [] },
+    { "titleEn": "Snow Magic Fantasy", "tjNumber": "28604", "lyrics": [] },
+    { "titleEn": "SOS", "tjNumber": "28694", "lyrics": [] },
+    { "titleEn": "Starlight Parade", "tjNumber": "68829", "lyrics": [] },
+    { "titleEn": "Tenshi to Akuma", "tjNumber": "27757", "lyrics": [] },
+    { "titleEn": "The Peak", "tjNumber": "54336", "lyrics": [] },
+    { "titleEn": "The War of the Rainbow Color", "tjNumber": "27703", "lyrics": [] }
+  ]
+}

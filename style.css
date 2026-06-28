@@ -1,0 +1,269 @@
+/* 1. 최상단 구글 폰트 링크에 '연성(Yeon Sung)' 폰트 추가 및 기존 손글씨 폰트 정리 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;700&family=Yeon+Sung&display=swap');
+/* 'Playwrite GB S Guides' 필기체 폰트 추가 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;700&family=Playwrite+GB+S+Guides&family=Yeon+Sung&display=swap');
+/* 'Rajdhani' 폰트 추가 */
+@import url('https://fonts.google.com/specimen/Rajdhani?preview.lang=en_Latn&lang=en_Latn');
+
+/* 기본 스타일 초기화 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Malgun Gothic', sans-serif;
+  background-color: #fcfbf9; /* 미색 배경 */
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  padding: 30px 20px;
+  text-align: center;
+  position: relative; /* 삼단바 버튼 배치를 위한 기준점 */
+}
+
+header h1 {
+  font-family: 'Noto Serif KR', 'Batang', serif; /* 불러온 웹폰트 적용, 부재 시 기본 바탕체 */
+  font-size: 2.2rem;
+  font-weight: 700; /* 진하고 정갈하게 로고처럼 표현 */
+  letter-spacing: 2px;
+  color: #222;
+  transition: margin-left 0.3s ease;
+}
+
+/* 💡 삼단바 버튼 기본 디자인 (넓은 화면에서는 숨김) */
+.menu-btn {
+  display: none; /* 기본 숨김 */
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 22px;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.menu-btn span {
+  display: block;
+  width: 100%;
+  height: 3.5px;
+  background-color: #333;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* 2분할 레이아웃 */
+.container {
+  display: flex;
+  min-height: 80vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* 세로선 경계 (왼쪽 영역) */
+.sidebar {
+  width: 250px;
+  padding: 20px;
+  border-right: 1.5px solid #ccc;
+  background-color: #fcfbf9; /* 미색 유지 */
+  transition: left 0.3s ease-in-out; /* 부드러운 슬라이드 애니메이션 */
+}
+
+/* 왼쪽 사이드바의 '아티스트명' 타이틀을 '연성' 폰트로 변경 */
+.sidebar h2 {
+  font-family: 'Yeon Sung', cursive, sans-serif;
+  font-size: 1.6rem; /* 연성 폰트 비율에 맞춰 크기 조정 */
+  font-weight: normal;
+  margin-bottom: 15px;
+  color: #555;
+  letter-spacing: 1px;
+}
+
+#artist-list {
+  list-style: none;
+}
+
+/* 왼쪽 사이드바의 아티스트 목록 글씨체를 Playwrite 필기체로 변경 */
+#artist-list li {
+  font-family: 'Playwrite GB S Guides', cursive, sans-serif;
+  font-size: 0.95rem; /* 필기체 특성상 글자 크기와 자간 최적화 */
+  padding: 14px 8px;
+  cursor: pointer;
+  border-bottom: 1px dashed #eee;
+  transition: all 0.2s ease;
+}
+
+#artist-list li:hover {
+  color: #ff6b6b;
+  padding-left: 15px;
+}
+
+/* 오른쪽 상세 영역 */
+.content {
+  flex: 1;
+  padding: 20px 40px;
+  transition: all 0.3s ease;
+}
+
+/* 메인 화면의 'OOO의 곡 목록' 타이틀을 '연성' 폰트로 변경 */
+#selected-artist-title {
+  font-family: 'Yeon Sung', cursive, sans-serif;
+  font-size: 1.8rem; 
+  color: #444;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* 가로선 (임시 숨김 처리용 클래스와 연계) */
+.horizontal-line {
+  border: 0;
+  height: 1.5px;
+  background: #ccc;
+  margin: 30px 0;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 1. 곡 버튼들을 감싸는 바둑판 구역 */
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 한 줄에 4개씩 균등 분할 */
+  gap: 12px; /* 버튼 사이의 상하좌우 간격 */
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+/* 곡 버튼 글씨체를 'Rajdhani' 서체로 변경 */
+.song-btn {
+  font-family: 'Rajdhani', sans-serif;
+  padding: 12px 10px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px; 
+  cursor: pointer;
+  font-weight: 600; 
+  text-align: center;
+  word-break: break-word; 
+  line-height: 1.2;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03); 
+}
+
+/* 3. 버튼 마우스 오버 효과 */
+.song-btn:hover {
+  background-color: #ff6b6b;
+  color: #ffffff;
+  border-color: #ff6b6b;
+  transform: translateY(-2px); /* 살짝 떠오르는 효과 */
+  box-shadow: 0 4px 8px rgba(255, 107, 107, 0.2);
+}
+
+/* 상세 가사 및 하단 정보 스타일 */
+.song-info {
+  margin-bottom: 25px;
+}
+
+/* 가사 노출 구역의 '곡명'을 '연성' 폰트로 변경 */
+.song-title {
+  font-family: 'Yeon Sung', cursive, sans-serif;
+  font-size: 2.2rem; 
+  font-weight: bold;
+  margin-right: 15px;
+  color: #222;
+  line-height: 1.2;
+}
+
+.tj-number {
+  font-size: 1rem;
+  color: #888;
+}
+
+.lyric-group {
+  margin-bottom: 24px;
+}
+
+.lyric-group .jp {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.lyric-group .romaji {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.lyric-group .kr {
+  font-size: 1.05rem;
+  color: #ff6b6b;
+}
+
+
+/* 📱 768px 이하 해상도 (태블릿 및 모바일) 반응형 스타일 */
+@media (max-width: 700px) {
+  /* 1. 삼단바 버튼 노출 */
+  .menu-btn {
+    display: flex;
+  }
+
+  /* 2. 타이틀이 삼단바와 겹치지 않게 여백 조정 */
+  header h1 {
+    font-size: 1.8rem;
+    margin-left: 40px;
+    text-align: left;
+  }
+
+  /* 3. 왼쪽 아티스트 영역을 화면 왼쪽 바깥으로 강제 은닉 */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px; /* 사이드바 너비 너머로 완전히 숨김 */
+    width: 250px;
+    height: 100vh;
+    border-right: 1px solid #ccc;
+    box-shadow: 4px 0 12px rgba(0, 0, 0, 0.12);
+    z-index: 999;
+    padding-top: 80px; /* 상단 삼단바 영역과 겹치지 않게 조절 */
+  }
+
+  /* 4. app.js에 의해 active 클래스가 추가되면 화면 안으로 노출 */
+  .sidebar.active {
+    left: 0;
+  }
+
+  /* 5. 우측 본문 영역이 가로 폭 전체(100%)를 활용하도록 격리 해제 */
+  .content {
+    padding: 20px;
+    width: 100%;
+  }
+
+  /* 6. 세로로 길게 찌그러지던 바둑판 레이아웃을 모바일 화면 비율에 맞춰 정상화 */
+  .song-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); /* 화면 크기에 맞게 한 줄당 개수 자동 배치 */
+    gap: 10px;
+  }
+
+  .song-btn {
+    padding: 15px 10px;
+    font-size: 0.85rem;
+  }
+
+  .song-title {
+    display: block;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "artistEn": "Yorushika",
+  "artistKo": "요루시카",
+  "songs": [
+    { "titleEn": "Dakara Boku wa Ongaku o Yametada", "tjNumber": "68045", "lyrics": [] },
+    { "titleEn": "Hana ni Rokujou", "tjNumber": "68266", "lyrics": [] },
+    { "titleEn": "Hitorinbo Envy (Yorushika Ver.)", "tjNumber": "68439", "lyrics": [] },
+    { "titleEn": "Itte", "tjNumber": "68028", "lyrics": [] },
+    { "titleEn": "Left-Right Blind", "tjNumber": "68615", "lyrics": [] },
+    { "titleEn": "Matasaburo", "tjNumber": "68461", "lyrics": [] },
+    { "titleEn": "Nautilus", "tjNumber": "68124", "lyrics": [] },
+    { "titleEn": "Night Journey", "tjNumber": "68171", "lyrics": [] },
+    { "titleEn": "Rain with Cappuccino", "tjNumber": "68123", "lyrics": [] },
+    { "titleEn": "Shayou", "tjNumber": "68769", "lyrics": [] },
+    { "titleEn": "Shisou Hanban", "tjNumber": "68222", "lyrics": [] },
+    { "titleEn": "Spring Thief", "tjNumber": "68379", "lyrics": [] },
+    { "titleEn": "Sunny", "tjNumber": "68855", "lyrics": [] },
+    { "titleEn": "Tada Kimi ni Hare", "tjNumber": "68140", "lyrics": [] },
+    { "titleEn": "Telepath", "tjNumber": "68726", "lyrics": [] }
+  ]
+}

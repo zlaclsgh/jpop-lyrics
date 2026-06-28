@@ -1,0 +1,28 @@
+{
+  "artistEn": "Back number",
+  "artistKo": "백넘버",
+  "songs": [
+    { "titleEn": "Aru Mirai yori Ai o Komete", "tjNumber": "52927", "lyrics": [] },
+    { "titleEn": "Atarashii Koibitotachi ni", "tjNumber": "68484", "lyrics": [] },
+    { "titleEn": "Blue Amber", "tjNumber": "52942", "lyrics": [] },
+    { "titleEn": "Check no One Piece", "tjNumber": "52824", "lyrics": [] },
+    { "titleEn": "Christmas Song", "tjNumber": "27807", "lyrics": [] },
+    { "titleEn": "Daifuseikai", "tjNumber": "28910", "lyrics": [] },
+    { "titleEn": "Doushitemo Doushitemo", "tjNumber": "52443", "lyrics": [] },
+    { "titleEn": "Fuyu to Haru", "tjNumber": "68924", "lyrics": [] },
+    { "titleEn": "Hanataba", "tjNumber": "68719", "lyrics": [] },
+    { "titleEn": "HAPPY BIRTHDAY", "tjNumber": "68009", "lyrics": [] },
+    { "titleEn": "Happy End", "tjNumber": "28675", "lyrics": [] },
+    { "titleEn": "Heroine", "tjNumber": "27762", "lyrics": [] },
+    { "titleEn": "I Love You", "tjNumber": "68683", "lyrics": [] },
+    { "titleEn": "Kiiro", "tjNumber": "68520", "lyrics": [] },
+    { "titleEn": "Kimi no Koibito ni Nattara", "tjNumber": "52900", "lyrics": [] },
+    { "titleEn": "Mabataki", "tjNumber": "28816", "lyrics": [] },
+    { "titleEn": "Setagaya Love Story", "tjNumber": "52404", "lyrics": [] },
+    { "titleEn": "Shiawase", "tjNumber": "28968", "lyrics": [] },
+    { "titleEn": "Suiheisen", "tjNumber": "68446", "lyrics": [] },
+    { "titleEn": "Takane no Hanako-san", "tjNumber": "27805", "lyrics": [] },
+    { "titleEn": "Velvet no Uta", "tjNumber": "68655", "lyrics": [] },
+    { "titleEn": "Watagashi", "tjNumber": "68091", "lyrics": [] }
+  ]
+}

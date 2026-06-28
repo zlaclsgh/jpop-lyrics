@@ -1,0 +1,13 @@
+{
+  "artistEn": "Novelbright",
+  "artistKo": "노벨브라이트",
+  "songs": [
+    { "titleEn": "Aihana", "tjNumber": "68257", "lyrics": [] },
+    { "titleEn": "Opening Act", "tjNumber": "68571", "lyrics": [] },
+    { "titleEn": "Omoikoto", "tjNumber": "68326", "lyrics": [] },
+    { "titleEn": "Sunny drop", "tjNumber": "68337", "lyrics": [] },
+    { "titleEn": "Tsukimisou", "tjNumber": "68417", "lyrics": [] },
+    { "titleEn": "Walking with you", "tjNumber": "68172", "lyrics": [] },
+    { "titleEn": "Yukikage", "tjNumber": "68388", "lyrics": [] }
+  ]
+}

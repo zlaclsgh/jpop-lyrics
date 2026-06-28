@@ -1,0 +1,18 @@
+{
+  "artistEn": "Vaundy",
+  "artistKo": "바운디",
+  "songs": [
+    { "titleEn": "Chainsaw Blood", "tjNumber": "68661", "lyrics": [] },
+    { "titleEn": "Fukakouryoku", "tjNumber": "68356", "lyrics": [] },
+    { "titleEn": "Hadaka no Yuusha", "tjNumber": "68524", "lyrics": [] },
+    { "titleEn": "Hanauranai", "tjNumber": "68487", "lyrics": [] },
+    { "titleEn": "Kaiju no Hanauta", "tjNumber": "68703", "lyrics": [] },
+    { "titleEn": "Mabataki", "tjNumber": "68581", "lyrics": [] },
+    { "titleEn": "Odoriko", "tjNumber": "68508", "lyrics": [] },
+    { "titleEn": "Replica", "tjNumber": "68853", "lyrics": [] },
+    { "titleEn": "Shiwase", "tjNumber": "68424", "lyrics": [] },
+    { "titleEn": "Time Paradox", "tjNumber": "68874", "lyrics": [] },
+    { "titleEn": "Todome no Ichigeki", "tjNumber": "68840", "lyrics": [] },
+    { "titleEn": "Tokyo Flash", "tjNumber": "68434", "lyrics": [] }
+  ]
+}

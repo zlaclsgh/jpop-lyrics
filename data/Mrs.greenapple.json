@@ -1,0 +1,18 @@
+{
+  "artistEn": "Mrs. GREEN APPLE",
+  "artistKo": "미세스 그린 애플",
+  "songs": [
+    { "titleEn": "Antenna", "tjNumber": "68885", "lyrics": [] },
+    { "titleEn": "Ao to Natsu", "tjNumber": "68127", "lyrics": [] },
+    { "titleEn": "Boku no Koto", "tjNumber": "68248", "lyrics": [] },
+    { "titleEn": "Dance Hall", "tjNumber": "68620", "lyrics": [] },
+    { "titleEn": "Harushuu", "tjNumber": "68207", "lyrics": [] },
+    { "titleEn": "Inferno", "tjNumber": "68095", "lyrics": [] },
+    { "titleEn": "Lilac", "tjNumber": "68897", "lyrics": [] },
+    { "titleEn": "Magic", "tjNumber": "68835", "lyrics": [] },
+    { "titleEn": "Romantisism", "tjNumber": "68137", "lyrics": [] },
+    { "titleEn": "Soranji", "tjNumber": "68736", "lyrics": [] },
+    { "titleEn": "Tenbyou no Uta", "tjNumber": "68141", "lyrics": [] },
+    { "titleEn": "WanteD! WanteD!", "tjNumber": "28776", "lyrics": [] }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "artistEn": "Kessoku Band",
+  "artistKo": "결속밴드",
+  "songs": [
+    { "titleEn": "Ano Band", "tjNumber": "68725", "lyrics": [] },
+    { "titleEn": "Choudaisei", "tjNumber": "52807", "lyrics": [] },
+    { "titleEn": "Distortion!!", "tjNumber": "68694", "lyrics": [] },
+    { "titleEn": "Dofuku", "tjNumber": "52643", "lyrics": [] },
+    { "titleEn": "Flashbacker", "tjNumber": "68742", "lyrics": [] },
+    { "titleEn": "Gata Gota Koto Koto", "tjNumber": "52918", "lyrics": [] },
+    { "titleEn": "Hitoribocchi Tokyo", "tjNumber": "68741", "lyrics": [] },
+    { "titleEn": "I Can't Sing a Love Song", "tjNumber": "68817", "lyrics": [] },
+    { "titleEn": "Imamade mo Korekara mo", "tjNumber": "52701", "lyrics": [] },
+    { "titleEn": "Karakara", "tjNumber": "68711", "lyrics": [] },
+    { "titleEn": "Meitou", "tjNumber": "52613", "lyrics": [] },
+    { "titleEn": "Nani ga Warui", "tjNumber": "68716", "lyrics": [] },
+    { "titleEn": "Re:Re:", "tjNumber": "68914", "lyrics": [] },
+    { "titleEn": "Seiza ni Naretara", "tjNumber": "68735", "lyrics": [] },
+    { "titleEn": "Shikatsumoku", "tjNumber": "52516", "lyrics": [] },
+    { "titleEn": " someday baby", "tjNumber": "52973", "lyrics": [] },
+    { "titleEn": "The Little Sea", "tjNumber": "68766", "lyrics": [] },
+    { "titleEn": "Tsukinami ni Kagayake", "tjNumber": "68960", "lyrics": [] },
+    { "titleEn": "Wasuremono", "tjNumber": "52451", "lyrics": [] },
+    { "titleEn": "Watashi Dake Sadame", "tjNumber": "52549", "lyrics": [] },
+    { "titleEn": "Seishun Complex", "tjNumber": "68682", "lyrics": [] }
+  ]
+}

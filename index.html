@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J-POP 가사 번역 모음</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <button id="menu-toggle-btn" class="menu-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <h1>J-POP 가사 번역 모음</h1>
+  </header>
+
+  <main class="container">
+    <aside id="sidebar" class="sidebar">
+      <h2>아티스트명</h2>
+      <ul id="artist-list">
+      </ul>
+    </aside>
+
+    <section class="content">
+      <div id="song-section">
+        <h2 id="selected-artist-title">아티스트를 선택해주세요</h2>
+        <div id="song-list" class="song-grid">
+        </div>
+      </div>
+
+      <div id="lyrics-section" class="hidden">
+        <hr class="horizontal-line">
+        <div class="song-info">
+          <span id="detail-song-title" class="song-title">곡명</span>
+          <span id="detail-tj-number" class="tj-number">TJ 노래방 번호</span>
+        </div>
+        <div id="lyrics-container">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

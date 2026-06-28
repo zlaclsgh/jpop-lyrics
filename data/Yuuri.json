@@ -1,0 +1,22 @@
+{
+  "artistEn": "Yuuri",
+  "artistKo": "유우리",
+  "songs": [
+    { "titleEn": "Aitai", "tjNumber": "68804", "lyrics": [] },
+    { "titleEn": "Betelgeuse", "tjNumber": "68504", "lyrics": [] },
+    { "titleEn": "Billimillion", "tjNumber": "68729", "lyrics": [] },
+    { "titleEn": "Christmas Eve", "tjNumber": "68688", "lyrics": [] },
+    { "titleEn": "Curtain Call", "tjNumber": "68939", "lyrics": [] },
+    { "titleEn": "Dry Flower", "tjNumber": "68350", "lyrics": [] },
+    { "titleEn": "Gajumaru ~Heaven in the Sky~", "tjNumber": "68878", "lyrics": [] },
+    { "titleEn": "Kakurenbo", "tjNumber": "68288", "lyrics": [] },
+    { "titleEn": "Koiiro", "tjNumber": "68841", "lyrics": [] },
+    { "titleEn": "Leo", "tjNumber": "68523", "lyrics": [] },
+    { "titleEn": "Merry-Go-Round", "tjNumber": "68702", "lyrics": [] },
+    { "titleEn": "Mizukiri", "tjNumber": "68537", "lyrics": [] },
+    { "titleEn": "Natsu Ongaku", "tjNumber": "68600", "lyrics": [] },
+    { "titleEn": "Peter Pan", "tjNumber": "68435", "lyrics": [] },
+    { "titleEn": "Shutter", "tjNumber": "68478", "lyrics": [] },
+    { "titleEn": "Woni mo Naranai", "tjNumber": "68541", "lyrics": [] }
+  ]
+}

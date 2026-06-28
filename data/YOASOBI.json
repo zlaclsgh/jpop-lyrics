@@ -1,0 +1,32 @@
+{
+  "artistEn": "YOASOBI",
+  "artistKo": "요아소비",
+  "songs": [
+    { "titleEn": "Adventure", "tjNumber": "68820", "lyrics": [] },
+    { "titleEn": "Ano Yume o Nazotte", "tjNumber": "68398", "lyrics": [] },
+    { "titleEn": "Ancore", "tjNumber": "68359", "lyrics": [] },
+    { "titleEn": "Biri-Biri", "tjNumber": "68993", "lyrics": [] },
+    { "titleEn": "Gunjou", "tjNumber": "68390", "lyrics": [] },
+    { "titleEn": "Haruka", "tjNumber": "68354", "lyrics": [] },
+    { "titleEn": "Haruzion", "tjNumber": "68402", "lyrics": [] },
+    { "titleEn": "HEART BEAT", "tjNumber": "68920", "lyrics": [] },
+    { "titleEn": "Idol", "tjNumber": "68781", "lyrics": [] },
+    { "titleEn": "Kaibutsu", "tjNumber": "68387", "lyrics": [] },
+    { "titleEn": "Love Letter", "tjNumber": "68514", "lyrics": [] },
+    { "titleEn": "Mister", "tjNumber": "68604", "lyrics": [] },
+    { "titleEn": "Monotone", "tjNumber": "52703", "lyrics": [] },
+    { "titleEn": "Moshimo Inochi ga Egaketara", "tjNumber": "68544", "lyrics": [] },
+    { "titleEn": "Mousukoshi Dake", "tjNumber": "68411", "lyrics": [] },
+    { "titleEn": "Butai ni Tatte", "tjNumber": "52705", "lyrics": [] },
+    { "titleEn": "Seventeen", "tjNumber": "68793", "lyrics": [] },
+    { "titleEn": "Shukufuku", "tjNumber": "68684", "lyrics": [] },
+    { "titleEn": "Sukida", "tjNumber": "68685", "lyrics": [] },
+    { "titleEn": "Taishou Roman", "tjNumber": "68519", "lyrics": [] },
+    { "titleEn": "Tabun", "tjNumber": "68406", "lyrics": [] },
+    { "titleEn": "Umi no Mani Mani", "tjNumber": "52738", "lyrics": [] },
+    { "titleEn": "UNDEAD", "tjNumber": "52595", "lyrics": [] },
+    { "titleEn": "Yoru ni Kakeru", "tjNumber": "68381", "lyrics": [] },
+    { "titleEn": "Yasashii Suisei", "tjNumber": "68385", "lyrics": [] },
+    { "titleEn": "Yuusha", "tjNumber": "68860", "lyrics": [] }
+  ]
+}
